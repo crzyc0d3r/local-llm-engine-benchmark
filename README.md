@@ -6,7 +6,7 @@ target pass when available. Use the same prompt and request settings with Uzu,
 MLX LM, and llama.cpp to compare complete application paths on your own hardware.
 
 This is a standard-library measurement harness, not an inference engine. The
-included synthetic stream validates HTTP parsing and measurement behavior without
+[offline demo](#run-offline) uses a synthetic stream that validates HTTP parsing and measurement behavior without
 downloading a model. Its timings and token counts are fixtures and must never be
 reported as model, chip, or engine benchmark results.
 
@@ -20,14 +20,7 @@ reported as model, chip, or engine benchmark results.
 | `test_benchmark.py` | Tests actual HTTP timing, warmup exclusion, request consistency, usage absence, SSE records, and URL credential rejection. |
 | `requirements.txt` | Records the Python version and zero external runtime dependencies. |
 
-```mermaid
-flowchart TD
-    A[Fixed prompt and settings] --> B[Warmup requests]
-    B --> C[Measured requests]
-    C --> D[Local model server]
-    D --> E[SSE output and usage]
-    E --> F[Timing and JSON report]
-```
+![Local LLM Engine Benchmark workflow from Fixed prompt and settings to Timing and JSON report](docs/architecture.svg)
 
 ## Run offline
 
