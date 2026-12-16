@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356" height="685" viewBox="0 0 356 685" role="img" aria-labelledby="title description">
+  <title id="title">Local LLM Engine Benchmark workflow from Fixed prompt and settings to Timing and JSON report</title>
+  <desc id="description">Fixed prompt and settings → Warmup requests. Warmup requests → Measured requests. Measured requests → Local model server. Local model server → SSE output and usage. SSE output and usage → Timing and JSON report.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-bars" class="glyph"><path d="M7 5v36h36M15 32v-9m11 9V9m11 23V17" stroke-width="4"/></g>
+    <g id="i-check" class="glyph"><circle cx="24" cy="24" r="20"/><path d="m14 24 7 7 14-15"/></g>
+    <g id="i-chip" class="glyph"><rect x="9" y="9" width="30" height="30" rx="5"/><path d="M17 17h14v14H17ZM17 3v6m14-6v6m-14 30v6m14-6v6M3 17h6m-6 14h6m30-14h6m-6 14h6"/></g>
+    <g id="i-doc" class="glyph"><path d="M10 4h19l9 9v31H10zM28 4v11h10M16 22h15M16 29h15M16 36h9"/></g>
+    <g id="i-stack" class="glyph"><path d="M3 14 24 4l21 10-21 10ZM3 24l21 10 21-10M3 34l21 10 21-10"/></g>
+  </defs>
+  <rect x="1" y="1" width="354" height="683" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M152,68.3 C152,77.85 152,88.45 152,98.67" class="edge-bg"/><path d="M152,68.3 C152,77.85 152,88.45 152,98.67" class="edge"/><polygon class="arrow" points="155.6,98.48 152,108.78 148.39,98.48"/></g>
+    <g class="gray"><path d="M152,181.3 C152,190.85 152,201.44 152,211.66" class="edge-bg"/><path d="M152,181.3 C152,190.85 152,201.44 152,211.66" class="edge"/><polygon class="arrow" points="155.6,211.48 152,221.78 148.39,211.48"/></g>
+    <g class="gray"><path d="M152,294.29 C152,303.84 152,314.44 152,324.66" class="edge-bg"/><path d="M152,294.29 C152,303.84 152,314.44 152,324.66" class="edge"/><polygon class="arrow" points="155.6,324.47 152,334.77 148.39,324.47"/></g>
+    <g class="gray"><path d="M152,407.29 C152,416.84 152,427.44 152,437.66" class="edge-bg"/><path d="M152,407.29 C152,416.84 152,427.44 152,437.66" class="edge"/><polygon class="arrow" points="155.6,437.47 152,447.77 148.39,437.47"/></g>
+    <g class="gray"><path d="M152,520.29 C152,529.84 152,540.43 152,550.65" class="edge-bg"/><path d="M152,520.29 C152,529.84 152,540.43 152,550.65" class="edge"/><polygon class="arrow" points="155.6,550.47 152,560.77 148.39,550.47"/></g>
+    <g class="ink"><rect class="node" x="0" y="0" width="304" height="68" rx="14"/><circle class="well" cx="31" cy="34" r="20"/><use xlink:href="#i-doc" transform="translate(17.8,20.8) scale(.55)"/><text x="173" y="40" class="main">Fixed prompt and settings</text></g>
+    <g class="blue"><rect class="node" x="37" y="112.99" width="230" height="68" rx="14"/><circle class="well" cx="68" cy="146.99" r="20"/><use xlink:href="#i-stack" transform="translate(54.8,133.79) scale(.55)"/><text x="173" y="152.99" class="main">Warmup requests</text></g>
+    <g class="green"><rect class="node" x="31.5" y="225.99" width="241" height="68" rx="14"/><circle class="well" cx="62.5" cy="259.99" r="20"/><use xlink:href="#i-bars" transform="translate(49.3,246.79) scale(.55)"/><text x="173" y="265.99" class="main">Measured requests</text></g>
+    <g class="violet"><rect class="node" x="32.5" y="338.99" width="239" height="68" rx="14"/><circle class="well" cx="63.5" cy="372.99" r="20"/><use xlink:href="#i-chip" transform="translate(50.3,359.79) scale(.55)"/><text x="173" y="378.99" class="main">Local model server</text></g>
+    <g class="green"><rect class="node" x="19.5" y="451.98" width="265" height="68" rx="14"/><circle class="well" cx="50.5" cy="485.98" r="20"/><use xlink:href="#i-check" transform="translate(37.3,472.78) scale(.55)"/><text x="173" y="491.98" class="main">SSE output and usage</text></g>
+    <g class="ink"><rect class="node" x="9" y="564.98" width="286" height="68" rx="14"/><circle class="well" cx="40" cy="598.98" r="20"/><use xlink:href="#i-bars" transform="translate(26.8,585.78) scale(.55)"/><text x="173" y="604.98" class="main">Timing and JSON report</text></g>
+  </g>
+</svg>
